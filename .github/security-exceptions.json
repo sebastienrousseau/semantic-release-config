@@ -3,20 +3,218 @@
     {
       "advisory": "GHSA-3g3m-2fjr-6pw4",
       "package": "glob",
-      "reason": "bundled inside @semantic-release/npm's npm 11; even npm 12 bundles glob 13, fixed in 14; dev-only release tooling",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles glob 13.0.6 and no npm release bundles the 13.0.7 fix yet; overrides cannot reach bundled dependencies; release tooling only. Re-reviewed 2026-12-04: still unfixable in this tree",
       "owner": "sebastienrousseau",
       "accepted": "2026-11-02",
-      "review_due": "2026-12-02",
+      "review_due": "2026-12-18",
       "expires": "2027-01-01"
     },
     {
       "advisory": "GHSA-g3hv-75wg-m249",
       "package": "minimatch",
-      "reason": "bundled inside @semantic-release/npm's npm 11; even npm 12 bundles minimatch 10, fixed in 11; dev-only release tooling",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles minimatch 10.2.5 and the fix is only in 11.0.1; overrides cannot reach bundled dependencies; release tooling only. Re-reviewed 2026-12-04: still unfixable in this tree",
       "owner": "sebastienrousseau",
       "accepted": "2026-11-02",
-      "review_due": "2026-12-02",
+      "review_due": "2026-12-18",
       "expires": "2027-01-01"
+    },
+    {
+      "advisory": "GHSA-qxr8-q827-836c",
+      "package": "glob",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles glob 13.0.6 and the fix is only in 14.0.6; overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-c859-jr93-m5j4",
+      "package": "minimatch",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles minimatch 10.2.5 and the fix is only in 11.0.8; overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-25mm-r35j-6hgm",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected >=7.5.22 <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-3wwj-8j6r-q339",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected >=7.5.5 <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-4pf9-5fpx-xmr6",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected >=7.5.5 <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-6wwr-g865-f46r",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected >=7.5.22 <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-72fp-85cc-g945",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected >=7.5.22 <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-7c32-79xj-j3jp",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected <8.0.2); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-98v3-7xjr-fg83",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected >=7.5.22 <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-9hmx-4f52-v64x",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-ffhw-4r4q-5cwv",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-gvrf-jx37-rjv5",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-hqgx-p3r3-2cfg",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-jmj2-9c5q-vw73",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected >=7.5.5 <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-mhqm-9wj8-w7r4",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-mpg7-vg3p-wc3m",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-p96f-8xj2-g85p",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected >=7.0.0 <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-ph3c-p786-j4rp",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected >=7.0.0 <7.5.24); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-qv2w-fc3h-pm27",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-rgjp-p5j7-w36x",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected >=7.5.0 <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-wpwg-r92p-fjjh",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-xm6h-2993-3ch9",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (affected <8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-04",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
     }
   ]
 }
