@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- `package-lock.json` moves cross-spawn 7.0.6 to 7.1.1 through an
+  `overrides` entry (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh,
+  GHSA-w3gc-668g-rf8f).
+
 ## [0.0.9] - 2026-11-16
 
 ### Changed
