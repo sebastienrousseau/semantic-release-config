@@ -3,7 +3,7 @@
 %global sitelib       %{_prefix}/lib/node_modules
 
 Name:           nodejs-sebastienrousseau-semantic-release-config
-Version:        0.0.9
+Version:        0.0.10
 Release:        1%{?dist}
 Summary:        Shareable semantic-release configuration rules for automated releases
 
@@ -40,8 +40,8 @@ install -pm 0644 package.json %{buildroot}%{sitelib}/%{npm_scope}/%{npm_bare}/
 %{sitelib}/%{npm_scope}/%{npm_bare}/
 
 %changelog
-* Mon Nov 16 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com> - 0.0.9-1
-- Release 0.0.9.
+* Mon Nov 16 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com> - 0.0.10-1
+- Release 0.0.10.
 
 * Fri Sep 11 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com> - 0.0.7-1
 - Initial packaging.
