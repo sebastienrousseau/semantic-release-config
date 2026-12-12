@@ -233,6 +233,24 @@
       "accepted": "2026-12-06",
       "review_due": "2026-12-18",
       "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-5qxq-cgm8-6j7r",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (<8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-11",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
+    },
+    {
+      "advisory": "GHSA-343g-5v7x-x325",
+      "package": "tar",
+      "reason": "bundled inside npm 12.2.3, which @semantic-release/npm (required by semantic-release and by the shipped config) installs; npm bundles tar 7.5.22 and no npm release bundles a fixed tar (<8.0.0); overrides cannot reach bundled dependencies; release tooling only",
+      "owner": "sebastienrousseau",
+      "accepted": "2026-12-11",
+      "review_due": "2026-12-18",
+      "expires": "2027-01-03"
     }
   ]
 }
