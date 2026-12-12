@@ -7,6 +7,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const { describe, it } = require("node:test");
+const { pathToFileURL } = require("node:url");
 
 const root = path.resolve(__dirname, "..");
 const pkg = require(path.join(root, "package.json"));
@@ -24,7 +25,7 @@ describe("@sebastienrousseau/semantic-release-config · zero-dep conformance", (
 
   it("matches index.js and index.mjs exports", async () => {
     const jsConfig = require(path.join(root, "index.js"));
-    const esm = await import(path.join(root, "index.mjs"));
+    const esm = await import(pathToFileURL(path.join(root, "index.mjs")).href);
     assert.deepEqual(jsConfig, cjsConfig);
     assert.deepEqual(esm.default, cjsConfig);
   });

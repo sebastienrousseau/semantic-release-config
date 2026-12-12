@@ -1,6 +1,6 @@
 # Maintainer: Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 pkgname=nodejs-sebastienrousseau-semantic-release-config
-pkgver=0.0.9
+pkgver=0.0.10
 pkgrel=1
 pkgdesc="Shareable semantic-release configuration rules for automated releases"
 arch=('any')
