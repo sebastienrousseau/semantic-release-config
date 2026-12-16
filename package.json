@@ -50,7 +50,7 @@
     "fuzz": "node fuzz/fuzz_config.js"
   },
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.10"
+    "@sebastienrousseau/config-kit": "^0.0.12"
   },
   "engines": {
     "node": ">=20.0.0"
